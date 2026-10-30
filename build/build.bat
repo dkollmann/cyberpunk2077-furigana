@@ -39,9 +39,9 @@ xcopy /y /e "..\src\wolvenkit\Cyberpunk 2077 Furigana\packed\*" ..\dist\*
 echo Copy to CP2077FOLDER folder...
 xcopy /y /e ..\dist\* "%CP2077FOLDER%"
 
-echo Running redscript compiler...
+rem echo Running redscript compiler...
 rem redscript-cli.exe compile -s "%CP2077FOLDER%\r6\scripts" -b "%CP2077FOLDER%\r6\cache\final.redscripts.bk" -o "scripts_final_patched.redscripts"
-redscript-cli.exe compile -s "%CP2077FOLDER%\r6\scripts" -b "%CP2077FOLDER%\r6\cache\final.redscripts" -o "%CP2077FOLDER%\r6\cache\final.redscripts.modded"
+rem redscript-cli.exe compile -s "%CP2077FOLDER%\r6\scripts" -b "%CP2077FOLDER%\r6\cache\final.redscripts" -o "%CP2077FOLDER%\r6\cache\final.redscripts.modded"
 
 rem type "%CP2077FOLDER%\r6\cache\redscript.log"
 

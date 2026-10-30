@@ -1,7 +1,7 @@
 # cyberpunk2077-furigana
 Adds support for Japanese furigana for Cyberpunk 2077.
 
-Built for Cyberpunk 2077 version 2.2.1. Including support for Phantom Liberty.
+Built for Cyberpunk 2077 version 2.5. Including support for Phantom Liberty.
 
 The addon "Phantom Liberty" is not required.
 
@@ -25,20 +25,20 @@ This mod requires the following mods!!!
 
 
 ### Cyber Engine Tweaks
-This mod requires version 1.37.1 or higher.<br/>
+This mod requires version 1.38.1 or higher.<br/>
 https://www.nexusmods.com/cyberpunk2077/mods/107
 
 
 ### redscript
-This mod requires version 0.5.28 or higher.<br/>
+This mod requires version 0.5.32 or higher.<br/>
 https://www.nexusmods.com/cyberpunk2077/mods/1511
 
 
 ### RED4ext
-This mod requires version 1.30.0 or higher.<br/>
+This mod requires version 1.31.0 or higher.<br/>
 https://www.nexusmods.com/cyberpunk2077/mods/2380
 
 
 ### Native Settings UI
-This mod requires version 1.96 or higher.<br/>
+This mod requires version 1.97 or higher.<br/>
 https://www.nexusmods.com/cyberpunk2077/mods/3518
