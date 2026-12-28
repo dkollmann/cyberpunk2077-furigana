@@ -8,7 +8,7 @@ public func SetLineData(const lineData: script_ref<scnDialogLineData>) -> Void
 
 	if IsDefined(gameObject) && gameObject.IsDevice()
 	{
-		this.m_rootWidget.SetAnchorPoint(new Vector2(0.50, 0.00));
+		this.m_rootWidget.SetAnchorPoint(Vector2(0.50, 0.00));
 		this.m_limitSubtitlesDistance = true;
 		this.m_subtitlesMaxDistance = 10.00;
 		this.m_bubbleMinDistance = 10.00;
@@ -17,14 +17,14 @@ public func SetLineData(const lineData: script_ref<scnDialogLineData>) -> Void
 	{
 		if IsDefined(gameObject) && this.m_isOverHead
 		{
-			this.m_rootWidget.SetAnchorPoint(new Vector2(0.50, 1.00));
+			this.m_rootWidget.SetAnchorPoint(Vector2(0.50, 1.00));
 			this.m_limitSubtitlesDistance = true;
 			this.m_subtitlesMaxDistance = 30.00;
 			this.m_bubbleMinDistance = 25.00;
 		}
 		else
 		{
-			this.m_rootWidget.SetAnchorPoint(new Vector2(0.50, 1.00));
+			this.m_rootWidget.SetAnchorPoint(Vector2(0.50, 1.00));
 			this.m_limitSubtitlesDistance = false;
 			this.m_subtitlesMaxDistance = 0.00;
 			this.m_bubbleMinDistance = 0.00;
@@ -78,7 +78,7 @@ public func SetLineData(const lineData: script_ref<scnDialogLineData>) -> Void
 			generator.GenerateFurigana(root, Deref(lineData).text, "", Deref(lineData).duration, CRUIDToUint64(Deref(lineData).id), fontsize, false, false, GenerateFuriganaTextType.Default);
 		}
 
-		inkTextRef.SetVisible(this.m_container_normal, false);
-		inkTextRef.SetVisible(this.m_container_wide, false);
+		inkWidgetRef.SetVisible(this.m_container_normal, false);
+		inkWidgetRef.SetVisible(this.m_container_wide, false);
 	}
 }

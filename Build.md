@@ -17,12 +17,12 @@ These are the steps usually required to update the mod.
 - Run "import_subtitles.bat", to import the updated subtitles back into the game format.
 
 ## Update Binaries
-Requires Visual Studio 2022 setup for C++.
+Requires Visual Studio 2026 setup for C++.
 
 - Open the submodule "src\red4ext\sdk" and make sure you check out the remote "master" branch.
 - You might have to update the Visual Studio project files, so open a command-line in the "src\red4ext\sdk" folder.
-- Run ```cmake -S . -B build -G "Visual Studio 17 2022"```
-- Open "src\red4ext\cyberpunk2077-furigana.sln" in Visual Studio 2022.
+- Run ```cmake -S . -B build -G "Visual Studio 18 2026"```
+- Open "src\red4ext\cyberpunk2077-furigana.sln" in Visual Studio 2026.
 - Update the version "RED4EXT_SEMVER" at the bottom of "dllmain.cpp" to bump up the version of the mod.
 - Rebuild the "Release x64" version.
 

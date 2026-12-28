@@ -100,7 +100,7 @@ void AddFragment(StrSplitFuriganaList &fragments, int start, int size, int charc
     fragments.PushBack((short)type);
 }
 
-void StrAddSpaces(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, RED4ext::CString* aOut, int64_t a4)
+void StrAddSpaces(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, RED4ext::CString* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -195,7 +195,7 @@ int FindStringIdEnd(const char8_t *text)
 }
 
 
-void StrSplitFurigana(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, StrSplitFuriganaList* aOut, int64_t a4)
+void StrSplitFurigana(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, StrSplitFuriganaList* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -415,7 +415,7 @@ void ParseFurigana(const char8_t *textstr, int textsize, int katakanamode, StrSp
 #endif // _DEBUG
 }
 
-void StrStripFurigana(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, RED4ext::CString* aOut, int64_t a4)
+void StrStripFurigana(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, RED4ext::CString* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -477,7 +477,7 @@ void StrStripFurigana(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFra
     (*aOut) = std::move(result);
 }
 
-void StrFindLastWord(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int* aOut, int64_t a4)
+void StrFindLastWord(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -533,7 +533,7 @@ void StrFindLastWord(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFram
     *aOut = lastword;
 }
 
-void StrOnlyLatin(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void StrOnlyLatin(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -571,7 +571,7 @@ void StrOnlyLatin(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, 
     *aOut = onlylatin;
 }
 
-void UnicodeStringLen(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int* aOut, int64_t a4)
+void UnicodeStringLen(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString text;
     RED4ext::GetParameter(aFrame, &text);
@@ -603,7 +603,7 @@ void UnicodeStringLen(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFra
     *aOut = count;
 }
 
-void CRUIDToUint64(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, int64_t a4)
+void CRUIDToUint64(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CRUID id {};
     RED4ext::GetParameter(aFrame, &id);
@@ -617,7 +617,7 @@ void CRUIDToUint64(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame,
     *aOut = id.unk00;
 }
 
-void OpenBrowser(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, int64_t a4)
+void OpenBrowser(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, const RED4ext::rtti::IType* a4)
 {
     RED4ext::CString url;
     RED4ext::GetParameter(aFrame, &url);
@@ -726,7 +726,7 @@ RED4EXT_C_EXPORT void RED4EXT_CALL Query(RED4ext::v1::PluginInfo* aInfo)
 {
     aInfo->name = L"Cyberpunk 2077 Furigana";
     aInfo->author = L"Daniel Kollmann";
-    aInfo->version = RED4EXT_V1_SEMVER(1, 3, 8);
+    aInfo->version = RED4EXT_V1_SEMVER(1, 3, 9);
     aInfo->runtime = RED4EXT_V1_RUNTIME_VERSION_LATEST;
     aInfo->sdk = RED4EXT_V1_SDK_VERSION_CURRENT;
 }

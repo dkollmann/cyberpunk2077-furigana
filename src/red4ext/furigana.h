@@ -2,7 +2,7 @@
 
 // ReSharper disable once CppUnusedIncludeDirective
 #include "RED4ext/Memory/Allocators.hpp"
-#include "RED4ext/DynArray.hpp"
+#include "RED4ext/Containers/DynArray.hpp"
 
 
 enum class StrSplitFuriganaListType : short

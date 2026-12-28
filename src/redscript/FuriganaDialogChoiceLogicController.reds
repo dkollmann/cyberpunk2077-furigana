@@ -64,7 +64,7 @@ private final func UpdateDialogHubData() -> Void
 		inkTextRef.SetText(currentItem.m_tagTextRef, tags);
 		inkWidgetRef.SetVisible(currentItem.m_tagTextRef, hasTags);
 		inkWidgetRef.SetVisible(currentItem.m_tagSeparator, hasTags);
-		inkTextRef.SetVisible(currentItem.m_ActiveTextRef, false);
+		inkWidgetRef.SetVisible(currentItem.m_ActiveTextRef, false);
 
 		currentItem.SetType(currListChoiceData.type);
 		currentItem.SetDedicatedInput(currListChoiceData.inputActionName);

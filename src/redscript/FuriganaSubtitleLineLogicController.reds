@@ -102,7 +102,7 @@ public func SetLineData(const lineData: script_ref<scnDialogLineData>) -> Void
 	}
 	else
 	{
-		inkTextRef.SetVisible(this.m_targetTextWidgetRef, false);
+		inkWidgetRef.SetVisible(this.m_targetTextWidgetRef, false);
 
 		// show normal lines
 		let generator = new FuriganaGenerator().init(FuriganaGeneratorMode.Dialog);

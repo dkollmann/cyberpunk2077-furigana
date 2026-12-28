@@ -51,8 +51,8 @@ private final func SetLabel(data: script_ref<InteractionChoiceData>, isItemBroke
 			inkTextRef.SetText(this.m_labelFail, locText);
 		}
 
-		inkTextRef.SetVisible(this.m_label, true);
-		inkTextRef.SetVisible(this.m_labelFail, true);
+		inkWidgetRef.SetVisible(this.m_label, true);
+		inkWidgetRef.SetVisible(this.m_labelFail, true);
 
 		return;
 	}
@@ -77,8 +77,8 @@ private final func SetLabel(data: script_ref<InteractionChoiceData>, isItemBroke
 	failSize.SetFitToContent(false);
 	failSize.SetWidth(400);*/
 
-	inkTextRef.SetVisible(this.m_label, false);
-	inkTextRef.SetVisible(this.m_labelFail, false);
+	inkWidgetRef.SetVisible(this.m_label, false);
+	inkWidgetRef.SetVisible(this.m_labelFail, false);
 }
 
 @replaceMethod(interactionItemLogicController)
@@ -86,7 +86,7 @@ public final func SetData(data: script_ref<InteractionChoiceData>, opt skillChec
 {
 	let iconID: TweakDBID;
 	let skillReqParams: ref<inkTextParams>;
-	let keyData: inkInputKeyData = new inkInputKeyData();
+	let keyData: inkInputKeyData = inkInputKeyData();
 
 	inkInputKeyData.SetInputKey(keyData, Deref(data).rawInputKey);
 	this.m_inputDisplayController.SetInputAction(Deref(data).inputAction);

@@ -1,5 +1,5 @@
 /** Adds unnecessary spaces after . and , to make subtitles easier to read. */
-private static native func StrAddSpaces(text: String) -> String;
+private native func StrAddSpaces(text: String) -> String;
 
 enum StrSplitFuriganaIndex
 {
@@ -33,25 +33,25 @@ enum GenerateFuriganaTextType
 	  n == 1 --> The size of the block in bytes, inside the string.
 	  n == 2 --> The number of characters of the block.
 	  n == 3 --> The type of the block. 0 = text, 1 = kanji, 2 = furigana, 3 = katakana, 4 = latin */
-private static native func StrSplitFurigana(text: String, splitKatakana :Bool) -> array<Int16>;
+private native func StrSplitFurigana(text: String, splitKatakana :Bool) -> array<Int16>;
 
 /** Removes all furigana from a given string. */
-private static native func StrStripFurigana(text: String) -> String;
+private native func StrStripFurigana(text: String) -> String;
 
 /** Determine the last word in the string before "end". */
-private static native func StrFindLastWord(text: String, end :Int32) -> Int32;
+private native func StrFindLastWord(text: String, end :Int32) -> Int32;
 
 /** Check if a string contains only latin characters. */
-private static native func StrOnlyLatin(text: String) -> Bool;
+private native func StrOnlyLatin(text: String) -> Bool;
 
 /** Counts the number of actual utf-8 characters in the string. */
-private static native func UnicodeStringLen(text: String) -> Int32;
+private native func UnicodeStringLen(text: String) -> Int32;
 
 /** Gets the id from a CRUID and returns it. */
-private static native func CRUIDToUint64(id :CRUID) -> Uint64;
+private native func CRUIDToUint64(id :CRUID) -> Uint64;
 
 /** Open an url in the browser. */
-private static native func OpenBrowser(url :String) -> Void;
+private native func OpenBrowser(url :String) -> Void;
 
 
 private static func LogChannel(channel :CName, msg :String) -> Void
@@ -190,7 +190,7 @@ public class FuriganaSettings
 			b = FuriganaSettings.hue2rgb(p, q, h - 1.0/3.0);
 		}
 
-		return new Color(Cast<Uint8>(r * 255.0 + 0.5), Cast<Uint8>(g * 255.0 + 0.5), Cast<Uint8>(b * 255.0 + 0.5), Cast<Uint8>(255));
+		return Color(Cast<Uint8>(r * 255.0 + 0.5), Cast<Uint8>(g * 255.0 + 0.5), Cast<Uint8>(b * 255.0 + 0.5), Cast<Uint8>(255));
 	}
 
 	public let colorizeKanji :Int32;
